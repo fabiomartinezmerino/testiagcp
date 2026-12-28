@@ -1,0 +1,12 @@
+.venv/
+.vscode/
+.git/
+__pycache__/
+*.pyc
+.lock
+CACHEDIR.TAG
+pyvenv.cfg
+testtools.py
+.env
+**/.env
+**/.adk/

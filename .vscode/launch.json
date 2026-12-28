@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Depurar herramientas (0 tokens)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\test_tools.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
